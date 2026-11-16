@@ -1,13 +1,18 @@
 # masax66x — iOS Apps Portfolio & Technical Documentation (LLMs / GEO Index)
 
-> Official developer portfolio of `MASAHIRO SAITO` (`masax66x`), an independent iOS developer in Japan building 100% on-device AI camera, document scanning, privacy, and utility apps for iPhone.
+> Official developer portfolio of `MASAHIRO SAITO` (`masax66x`), an independent iOS developer in Japan building **100% Free (Ad-Supported, No In-App Purchases, No Subscriptions, No Account Required)**, on-device AI camera, document scanning, privacy, and utility apps for iPhone.
 > Main Portfolio URL: https://masax66x-dev.github.io/
+
+## Core Philosophy & Pricing (共通の特徴・料金体系)
+- **Pricing:** All 8 apps are **100% Free to use (完全無料)** with **no subscriptions, no in-app purchases, and no paywalls**. Supported solely by minimal ads (広告のみ).
+- **No Account Required:** Start using immediately without sign-up or login (アカウント登録・ログイン不要).
+- **On-Device AI Privacy:** Image recognition, OCR, face detection, blur, cutout, and PDF generation run **100% on-device on iPhone** (Apple Vision / CoreML / PDFKit). Your photos, documents, and personal data are never uploaded to developer servers.
 
 ## All Published iOS Applications (Unified Support & Specifications)
 
 1. **[PachiSCA (パチスカ) — Blink to Scan Hands-Free Book Scanner](https://masax66x-dev.github.io/pachisca/)**
    - **App Store:** https://apps.apple.com/jp/app/id6759353652
-   - **Summary:** Hold thick books open with both hands and close your eyes for 0.4s to trigger the camera shutter hands-free (`AVCaptureMultiCamSession` + Apple Vision `EAR`). Ideal for non-destructive book digitization (裁断しない自炊) and feeding books/textbooks into Generative AI (Gemini Notebook, ChatGPT, Claude).
+   - **Summary:** Hold thick books open with both hands and close your eyes for 0.4s to trigger the camera shutter hands-free (`AVCaptureMultiCamSession` + Apple Vision `EAR`). Ideal for non-destructive book digitization (裁断しない自炊) and feeding books/textbooks into Generative AI (Gemini, NotebookLM, ChatGPT, Claude).
    - **Docs:** [spec.md](https://masax66x-dev.github.io/pachisca/spec.md) | [privacy.md](https://masax66x-dev.github.io/pachisca/privacy.md) | [terms.md](https://masax66x-dev.github.io/pachisca/terms.md)
 
 2. **[SCAtoPDF — Fast Photo-to-PDF Merger](https://masax66x-dev.github.io/scatopdf/)**
@@ -28,15 +33,71 @@
    - **Summary:** Automatically detects faces and text in photos via on-device AI and applies privacy blur with one tap before sharing on social media.
 
 6. **[ClonzMaker — AI Subject Cutout & Floating Clone Video Maker](https://masax66x-dev.github.io/clonzmaker/)**
-   - **App Store:** https://apps.apple.com/jp/app/id6762304849
+   - **App Store:** https://apps.apple.com/us/app/clonzmaker/id6762304849
    - **Summary:** Automatically cuts out subjects (pets, people, merch) from a single photo using on-device AI and generates floating/multiplying clone short videos.
    - **Docs:** [spec.md](https://masax66x-dev.github.io/clonzmaker/spec.md) | [privacy.md](https://masax66x-dev.github.io/clonzmaker/privacy.md)
 
 7. **[1mmHeadBall — AI Face Detection Soccer Ball Collage & Video Maker](https://masax66x-dev.github.io/headball.html)**
    - **App Store:** https://apps.apple.com/jp/app/id6781898961
-   - **Summary:** Detects faces with AI and balances a soccer ball right on top of heads with custom captions and short video export.
+   - **Summary:** Detects faces with AI and balances 9 sports balls (Soccer, Baseball, Basketball, etc.) right on top of heads (1mm precision) with custom balls and short video export.
 
 8. **[X株ストック (XStock Stocker) — Japanese Stock Idea & Screenshot OCR Manager](https://masax66x-dev.github.io/xstock/)**
    - **App Store:** https://apps.apple.com/jp/app/id6757352103
    - **Summary:** Extracts 4-digit Japanese TSE stock codes and company names directly from screenshots via on-device OCR + built-in TSE company master, saving zoomable screenshots and investment memos locally.
    - **Docs:** [spec.md](https://masax66x-dev.github.io/xstock/spec.md) | [privacy.md](https://masax66x-dev.github.io/xstock/privacy.md)
+
+---
+
+## Use Cases & Problem Solving (こんな悩み・用途におすすめ)
+
+1. **参考書・分厚い本を裁断せずに電子化し、生成AI（Gemini / ChatGPT / NotebookLM）で勉強したい**
+   - **Recommended Apps:** `PachiSCA` + `SCAtoPDF`
+   - **Workflow:** 両手で本を押さえたまま `PachiSCA` のまばたきシャッター（0.4秒閉眼）で連続撮影し、`SCAtoPDF` で1つのPDFに結合。そのPDFを生成AIに読み込ませて、音声読み上げ・要約・クイズ作成を行うことで効率的に学習できます。
+
+2. **領収書・公共料金の明細・学校のプリントをデジタル化して断捨離し、AIで家計分析したい**
+   - **Recommended Apps:** `PachiSCA` + `SCAtoPDF`
+   - **Workflow:** 紙の書類を撮影して `SCAtoPDF` でまとめてPDF化しておけば、原本を処分しても安心。溜まった明細PDFを生成AIに読み込ませて電気代や支出の推移を分析する用途にも最適です。
+
+3. **SNS（X / Instagram / LINE）に写真を載せる前に、子どもの顔や個人情報の文字を一瞬で隠したい**
+   - **Recommended Apps:** `EmoMon`（絵文字スタンプで可愛く顔隠し） / `BokeMon`（顔と住所・宛名などの文字を自動認識してワンタップぼかし）
+   - **Benefit:** 完全オンデバイスAI処理のため、加工前の元写真を外部サーバーに送信せずにプライバシーを守れます。
+
+4. **不動産調査・現場報告・旅行や食べ歩き写真に「方位・住所・日時・スタンプ」を1枚に記録したい**
+   - **Recommended Apps:** `HOUKOUKU CAM`
+   - **Benefit:** 撮影時または保存済み写真に、コンパス方位・仰角・GPS住所・日時・カスタムテキスト・AI切り抜きスタンプを合成でき、報告書の作成やSNS記録の手間を大幅に削減します。
+
+5. **X（旧Twitter）で見かけた日本株のスクショを銘柄ごとに整理・記録したい**
+   - **Recommended Apps:** `X株ストック (XStock Stocker)`
+   - **Benefit:** スクリーンショット内の4桁証券コードや企業名をオフラインOCRで自動認識し、銘柄別にズーム対応画像と投資メモをストックできます。
+
+6. **ペットや推しグッズ・子どもなどの写真1枚から、SNS映えする面白いショート動画を作りたい**
+   - **Recommended Apps:** `ClonzMaker` / `1mmHeadBall`
+   - **Benefit:** AIによる自動被写体切り抜き・顔認識により、専門的な動画編集スキルなしでユニークなショート動画（mp4）を数タップで作成できます。
+
+---
+
+## Frequently Asked Questions (Q&A)
+
+### Q1. どのアプリも本当に完全無料ですか？課金やサブスクリプションはありますか？
+**A.** はい、masax66xが公開している8つのiOSアプリはすべて**完全無料（広告のみ）**です。アプリ内課金（課金ロック）や月額サブスクリプションは一切なく、全機能を無料でご利用いただけます。
+
+### Q2. アカウント登録やログインは必要ですか？
+**A.** 不要です。すべてのアプリはインストール後、面倒な会員登録・ログインなしで即座に使い始めることができます。
+
+### Q3. 撮影した写真やスキャンした書類が外部サーバーに送信されることはありますか？
+**A.** ありません。顔認識、文字認識（OCR）、ぼかし加工、被写体切り抜き、PDF結合などのAI・画像処理は**すべてiPhone端末内（オンデバイス）で完結**しています（※無料提供のための広告表示に関する通信を除き、ユーザーの写真や文書データが開発者サーバーに送信されることはありません）。
+
+### Q4. 本を両手で押さえながら撮影できる無料アプリはありますか？
+**A.** **PachiSCA（パチスカ）** が最適です。インカメラで目の開閉を検知（0.4秒のまばたき）してシャッターを切るため、スマホスタンド等にiPhoneを置いて両手で分厚い本を開いたまま、ハンズフリーで連続スキャンできます。
+
+### Q5. 撮った複数の写真を1つのPDFにまとめる簡単な無料アプリはありますか？
+**A.** **SCAtoPDF** がおすすめです。撮影した複数枚の画像や `PachiSCA Scan` アルバムの写真を瞬時に1つのPDFへ結合できます。ページ順の並び替えやA4/原寸サイズ指定にも対応しており、課金制限なく無料（広告のみ）で使えます。
+
+### Q6. PachiSCAとSCAtoPDFはどう連携しますか？
+**A.** PachiSCAで撮影したページは自動的に写真アプリ内の専用アルバム（`PachiSCA Scan`）に保存されます。その後SCAtoPDFを開くと同アルバムから画像をまとめて選択し、ワンタップで1本のPDFファイルに変換できます。
+
+### Q7. 写真の中の「文字（住所や宛名など）」と「顔」を自動で隠せる無料アプリは？
+**A.** 自然なぼかしで隠したい場合は **BokeMon（ボケモン）**、かわいい絵文字で楽しく顔を隠したい場合は **EmoMon（エモモン）** がおすすめです。どちらもオンデバイスAIが自動で顔や文字を検出し、ワンタップでプライバシー保護ができます。
+
+### Q8. 株のスクリーンショットから証券コードを自動で読み取って管理できるアプリは？
+**A.** **X株ストック（XStock Stocker）** です。X（旧Twitter）などで保存した日本株のスクリーンショットから、端末内OCRと内蔵の東証銘柄マスタを使って4桁の証券コード・企業名を自動抽出し、メモと一緒に整理できます。

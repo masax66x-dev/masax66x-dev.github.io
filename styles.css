@@ -319,11 +319,155 @@ footer {
     font-size: 14px;
 }
 
+/* LLMO Sections: Use Cases & FAQ */
+.section-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.section-title {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    font-size: 16px;
+    color: var(--text-secondary);
+}
+
+.highlight-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.pill {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 600;
+    background: rgba(0, 113, 227, 0.16);
+    border: 1px solid rgba(0, 212, 255, 0.35);
+    color: #7dd3fc;
+}
+
+.usecase-section,
+.faq-section {
+    padding-bottom: 100px;
+}
+
+.usecase-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.usecase-card {
+    background: var(--card-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 28px 32px;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.usecase-card:hover {
+    border-color: rgba(0, 212, 255, 0.45);
+    transform: translateY(-4px);
+}
+
+.usecase-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #00d4ff;
+    margin-bottom: 10px;
+}
+
+.usecase-title {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    line-height: 1.45;
+}
+
+.usecase-body {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 14px;
+}
+
+.usecase-apps {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: var(--card-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 20px 26px;
+    transition: border-color 0.25s ease;
+}
+
+.faq-item[open] {
+    border-color: rgba(0, 212, 255, 0.45);
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    font-size: 20px;
+    color: #00d4ff;
+    flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-answer {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--glass-border);
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
-    .grid { grid-template-columns: 1fr; }
+    .grid,
+    .usecase-grid { grid-template-columns: 1fr; }
     .featured-card { grid-column: span 1; }
     .hero-title { font-size: 48px; }
+    .section-title { font-size: 30px; }
 }
 
 @media (max-width: 600px) {
