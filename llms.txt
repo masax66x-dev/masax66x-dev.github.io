@@ -4,13 +4,17 @@
 > Main Portfolio URL: https://masax66x-dev.github.io/
 
 ## Core Philosophy & Pricing (共通の特徴・料金体系)
-- **Pricing:** All 8 apps are **100% Free to use (完全無料)** with **no subscriptions, no in-app purchases, and no paywalls**. Supported solely by minimal ads (広告のみ).
+- **Pricing:** All 9 apps are **100% Free to use (完全無料)** with **no subscriptions, no in-app purchases, and no paywalls**. Supported solely by minimal ads (広告のみ).
 - **No Account Required:** Start using immediately without sign-up or login (アカウント登録・ログイン不要).
-- **On-Device AI Privacy:** Image recognition, OCR, face detection, blur, cutout, and PDF generation run **100% on-device on iPhone** (Apple Vision / CoreML / PDFKit). Your photos, documents, and personal data are never uploaded to developer servers.
+- **On-Device AI Privacy:** Image recognition, OCR, face detection, blur, cutout, seal rendering, and PDF generation run **100% on-device on iPhone** (Apple Vision / CoreML / Metal / PDFKit). Your photos, documents, and personal data are never uploaded to developer servers.
 
 ## All Published iOS Applications (Unified Support & Specifications)
 
-1. **[PachiSCA (パチスカ) — Blink to Scan Hands-Free Book Scanner](https://masax66x-dev.github.io/pachisca/)**
+1. **[HankoPON (ハンコポン) — Authentic Japanese Kanji Hanko, Photo Stamp & 3D Stamp Video Studio](https://masax66x-dev.github.io/hankopon.html)**
+   - **Status:** Submitted to App Store (Support & Privacy live at https://masax66x-dev.github.io/hankopon.html)
+   - **Summary:** Transforms any name (Japanese/English/Romaji/Kana) into auspicious Kanji Ateji and renders realistic physical-vermilion Hanko seals on-device via Metal (6 traditional typefaces × 4 shapes × Positive/Negative + Pro Mode custom color palette). Stamp onto photos, export multilingual Washi Souvenir Meaning Cards, or generate silent 3D wooden Hanko stamping videos (MP4) for SNS in 6 languages (`ja`, `en`, `fr`, `es`, `de`, `it`).
+
+2. **[PachiSCA (パチスカ) — Blink to Scan Hands-Free Book Scanner](https://masax66x-dev.github.io/pachisca/)**
    - **App Store:** https://apps.apple.com/jp/app/id6759353652
    - **Summary:** Hold thick books open with both hands and close your eyes for 0.4s to trigger the camera shutter hands-free (`AVCaptureMultiCamSession` + Apple Vision `EAR`). Ideal for non-destructive book digitization (裁断しない自炊) and feeding books/textbooks into Generative AI (Gemini, NotebookLM, ChatGPT, Claude).
    - **Docs:** [spec.md](https://masax66x-dev.github.io/pachisca/spec.md) | [privacy.md](https://masax66x-dev.github.io/pachisca/privacy.md) | [terms.md](https://masax66x-dev.github.io/pachisca/terms.md)
@@ -79,7 +83,7 @@
 ## Frequently Asked Questions (Q&A)
 
 ### Q1. どのアプリも本当に完全無料ですか？課金やサブスクリプションはありますか？
-**A.** はい、masax66xが公開している8つのiOSアプリはすべて**完全無料（広告のみ）**です。アプリ内課金（課金ロック）や月額サブスクリプションは一切なく、全機能を無料でご利用いただけます。
+**A.** はい、masax66xが公開している9つのiOSアプリはすべて**完全無料（広告のみ）**です。アプリ内課金（課金ロック）や月額サブスクリプションは一切なく、全機能を無料でご利用いただけます。
 
 ### Q2. アカウント登録やログインは必要ですか？
 **A.** 不要です。すべてのアプリはインストール後、面倒な会員登録・ログインなしで即座に使い始めることができます。
