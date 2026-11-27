@@ -24,9 +24,9 @@
    - **Summary:** Companion app to PachiSCA. Combines 50+ scanned book pages or photos from the `PachiSCA Scan` album into a single PDF in seconds with custom sorting (oldest, newest, selection order) and A4/original page sizing.
    - **Docs:** [spec.md](https://masax66x-dev.github.io/scatopdf/spec.md) | [privacy.md](https://masax66x-dev.github.io/scatopdf/privacy.md) | [terms.md](https://masax66x-dev.github.io/scatopdf/terms.md)
 
-3. **[HOUKOUKU CAM (報告カメラ) — Compass, Elevation, Address & Stamp Overlay Camera](https://masax66x-dev.github.io/houkouku_cam.html)**
-   - **App Store:** https://apps.apple.com/jp/app/id6756608831
-   - **Summary:** Overlays real-time compass azimuth, elevation angle, GPS address/coordinates, timestamps, custom text, and AI subject cutout stamps onto live camera shots or existing photos. Condenses all needed information into a single photo for field reports, real estate surveys, and food/travel logs.
+3. **[HOUKOUKU CAM (報告カメラ) — Compass, Elevation, Address & Stamp Overlay Camera (Ver 5.3)](https://masax66x-dev.github.io/houkouku_cam.html)**
+   - **App Store:** https://apps.apple.com/app/id6756608831
+   - **Summary:** Overlays real-time compass azimuth, elevation angle, GPS address/coordinates, timestamps, custom text, on-device Word-to-Stamp stickers (6 auto-detected styles), 21 curated food/cafe transparent PNG stamps, and AI subject cutout stamps onto live camera shots or existing photos. Condenses all needed information into a single photo for field reports, real estate surveys, and food/travel logs.
 
 4. **[EmoMon — On-Device AI Face Detection & Emoji Privacy Camera](https://masax66x-dev.github.io/emomon.html)**
    - **App Store:** https://apps.apple.com/jp/app/id6824192437
