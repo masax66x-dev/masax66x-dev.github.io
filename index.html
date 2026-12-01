@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>masax66x - iOS Developer Portfolio | AI × 直感的iOSアプリ開発</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>masax66x - iOS Developer Portfolio | 個人開発iOSアプリ集</title>
+    <link rel="stylesheet" href="portfolio.css">
     <link rel="canonical" href="https://masax66x-dev.github.io/">
-    <meta name="description" content="iOS Developer masax66x (MASAHIRO SAITO) 公式ポートフォリオ。HankoPON（本格漢字ハンコ＆写真スタンプ・押印動画）、PachiSCA（まばたきスキャン）、SCAtoPDF、HOUKOUKU CAM（方位・GPS・スタンプ合成カメラ）、EmoMon、BokeMon、ClonzMaker、1mmHeadBall、X株ストックなどオンデバイスAIを活用したiOSアプリを公開中。">
+    <meta name="description" content="iOS Developer masax66x (MASAHIRO SAITO) 公式ポートフォリオ。HOUKOUKU CAM（方位・GPS・スタンプ合成カメラ）、PachiSCA（まばたきスキャン）、SCAtoPDF、HankoPON、EmoMon、BokeMon、ClonzMaker、1mmHeadBall、X株ストックなどオンデバイスAIを活用したiOSアプリを公開中。">
     <meta property="og:title" content="masax66x - iOS Developer Portfolio">
-    <meta property="og:description" content="オンデバイスAI × 直感的なユーザー体験を追求する個人iOS開発者 masax66x の公式アプリ一覧・サポートポータル。">
+    <meta property="og:description" content="端末内完結のオンデバイスAIを活用した個人開発iOSアプリ集・サポートポータル。">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://masax66x-dev.github.io/">
     <meta property="og:image" content="https://masax66x-dev.github.io/assets/pachisca.png">
@@ -33,14 +33,14 @@
         "@type": "ItemList",
         "name": "masax66x iOS Applications",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "HankoPON", "url": "https://masax66x-dev.github.io/hankopon.html" },
-          { "@type": "ListItem", "position": 2, "name": "EmoMon", "url": "https://masax66x-dev.github.io/emomon.html" },
-          { "@type": "ListItem", "position": 3, "name": "BokeMon", "url": "https://masax66x-dev.github.io/bokemon.html" },
-          { "@type": "ListItem", "position": 4, "name": "PachiSCA", "url": "https://masax66x-dev.github.io/pachisca/" },
-          { "@type": "ListItem", "position": 5, "name": "SCAtoPDF", "url": "https://masax66x-dev.github.io/scatopdf/" },
-          { "@type": "ListItem", "position": 6, "name": "HOUKOUKU CAM", "url": "https://masax66x-dev.github.io/houkouku_cam.html" },
-          { "@type": "ListItem", "position": 7, "name": "ClonzMaker", "url": "https://masax66x-dev.github.io/clonzmaker/" },
-          { "@type": "ListItem", "position": 8, "name": "X株ストック", "url": "https://masax66x-dev.github.io/xstock/" },
+          { "@type": "ListItem", "position": 1, "name": "HOUKOUKU CAM", "url": "https://masax66x-dev.github.io/houkouku_cam.html" },
+          { "@type": "ListItem", "position": 2, "name": "PachiSCA", "url": "https://masax66x-dev.github.io/pachisca/" },
+          { "@type": "ListItem", "position": 3, "name": "HankoPON", "url": "https://masax66x-dev.github.io/hankopon.html" },
+          { "@type": "ListItem", "position": 4, "name": "SCAtoPDF", "url": "https://masax66x-dev.github.io/scatopdf/" },
+          { "@type": "ListItem", "position": 5, "name": "EmoMon", "url": "https://masax66x-dev.github.io/emomon.html" },
+          { "@type": "ListItem", "position": 6, "name": "BokeMon", "url": "https://masax66x-dev.github.io/bokemon.html" },
+          { "@type": "ListItem", "position": 7, "name": "X株ストック", "url": "https://masax66x-dev.github.io/xstock/" },
+          { "@type": "ListItem", "position": 8, "name": "ClonzMaker", "url": "https://masax66x-dev.github.io/clonzmaker/" },
           { "@type": "ListItem", "position": 9, "name": "1mmHeadBall", "url": "https://masax66x-dev.github.io/headball.html" }
         ]
       }
@@ -120,272 +120,393 @@
     </script>
 </head>
 <body>
-    <div class="background-blobs">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
-    </div>
-
-    <nav>
-        <div class="nav-content">
-            <a href="index.html" class="logo-text" style="text-decoration: none; color: inherit;">masax66x</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="site-brand">masax66x</a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="#featured">Picked</a>
+                <a href="#apps">Apps</a>
+                <a href="#use-cases">Use Cases</a>
+                <a href="#faq">FAQ</a>
+            </nav>
         </div>
-    </nav>
+    </header>
 
     <main>
-        <header class="hero">
-            <h1 class="hero-title">Creating Apps that <span class="gradient-text">Inspire & Simplify</span>.</h1>
-            <p class="hero-subtitle">
-                iOS Developer based in Japan — Pursuing On-Device AI & Intuitive UX.<br>
-                AI統合 × 直感的なユーザー体験を追求するiOSアプリ開発ポートフォリオ
-            </p>
-            <div class="highlight-pills">
-                <span class="pill">完全無料（広告のみ・課金なし）</span>
-                <span class="pill">アカウント登録不要</span>
-                <span class="pill">オンデバイスAI端末内完結</span>
+        <section class="hero">
+            <p class="hero-eyebrow">iOS Developer Portfolio — Japan</p>
+            <h1 class="hero-title">端末内で完結する、個人開発のiOSアプリ。</h1>
+            <p class="hero-subtitle-en">Indie iOS apps built with on-device AI for everyday photography, scanning, and utility.</p>
+            <ul class="hero-facts">
+                <li><strong>9 iOS Apps</strong></li>
+                <li>完全無料・広告のみ / Free, ad-supported</li>
+                <li>登録不要 / No account required</li>
+                <li>端末内処理 / 100% on-device AI</li>
+            </ul>
+        </section>
+
+        <!-- Featured Pickups -->
+        <section class="section" id="featured">
+            <div class="section-head">
+                <div class="section-title-group">
+                    <span class="section-label">Selected Works</span>
+                    <h2 class="section-title">ピックアップアプリ</h2>
+                </div>
+                <p class="section-note">実機画面でわかる代表的な2本 / Featured releases</p>
             </div>
-        </header>
 
-        <section class="app-section">
-            <div class="grid">
-
-                <!-- 1. HankoPON (New Submission Highlight) -->
-                <div class="card highlight-card">
-                    <span class="badge">NEW RELEASE</span>
-                    <div class="card-content">
-                        <img src="assets/hankopon.png" alt="HankoPON" class="app-icon">
-                        <div class="app-info">
-                            <h2 class="app-name">HankoPON</h2>
-                            <p class="app-tagline">💮 Kanji Hanko, Photo Stamp &amp; 3D Stamp Video • 本格漢字ハンコ＆写真スタンプ・押印動画</p>
-                            <p class="app-description">
-                                名前から縁起の良い漢字当て字＆リアル朱肉ハンコを瞬時に生成。6書体×4形状×ポジ／ネガ＆カラーパレット対応で、旅写真へのスタンプ合成や3D木製ハンコが押されるSNS向けショート動画（MP4）も完全オフラインで作成できます（6言語対応）。<br>
-                                <span style="color: #94a3b8; font-size: 0.9em;">Create authentic Japanese Kanji Hanko seals from any name, stamp them onto photos, generate Washi meaning cards, and export 3D wooden Hanko stamping videos (MP4) 100% on-device in 6 languages.</span>
-                            </p>
-                            <div class="actions">
-                                <a href="hankopon.html" class="btn btn-primary">Support &amp; Privacy</a>
+            <div class="featured-list">
+                <!-- Pickup 1: HOUKOUKU CAM -->
+                <article class="featured-item">
+                    <div class="featured-body">
+                        <div class="featured-header">
+                            <img src="assets/houkouku.jpg" alt="HOUKOUKU CAM icon" class="featured-icon">
+                            <div class="featured-title-wrap">
+                                <h3 class="featured-name">HOUKOUKU CAM</h3>
+                                <p class="featured-tagline">方位・住所・ことばスタンプ合成カメラ <span class="en-inline">/ Compass, GPS &amp; Stamp Camera</span></p>
                             </div>
                         </div>
-                    </div>
-                </div>
 
-                <!-- 2. EmoMon (Featured Highlight) -->
-                <div class="card highlight-card">
-                    <span class="badge">FEATURED</span>
-                    <div class="card-content">
-                        <img src="assets/emomon.png" alt="EmoMon" class="app-icon">
-                        <div class="app-info">
-                            <h2 class="app-name">EmoMon</h2>
-                            <p class="app-tagline">😊 AI Face Detection & Emoji Privacy • AI自動顔認識絵文字カメラ</p>
-                            <p class="app-description">
-                                AIが写真内の顔を瞬時に自動検出して、かわいい絵文字でプライバシー保護。一括置換や自由なサイズ調整でおしゃれに顔隠しできます。<br>
-                                <span style="color: #94a3b8; font-size: 0.9em;">Protect your photo privacy effortlessly with smart on-device AI face detection and customizable emoji stickers.</span>
-                            </p>
-                            <div class="actions">
-                                <a href="https://apps.apple.com/app/emomon/id6824192437" target="_blank" class="btn btn-primary">App Store</a>
-                                <a href="emomon.html" class="btn btn-outline">Support & Privacy</a>
-                            </div>
+                        <div class="bilingual-desc">
+                            <p class="desc-ja">方位・仰角・住所・日時や、好きな文字・透過スタンプをリアルタイムまたは保存済み写真に合成できます。Ver 5.3では好きな言葉から透過スタンプを生成する「ことばスタンプ作成」とグルメ・カフェ透過スタンプ21種を搭載。現場記録から食べ歩き・旅行ログまで1枚に収められます。</p>
+                            <p class="desc-en">Overlay live compass azimuth, elevation, GPS address, timestamps, and AI cutout stamps onto camera shots or saved photos. Includes v5.3 on-device Word-to-Stamp Creator and 21 food &amp; cafe stickers.</p>
+                        </div>
+
+                        <ul class="featured-points">
+                            <li>方位・仰角・GPS住所合成</li>
+                            <li>ことばスタンプ生成 (v5.3)</li>
+                            <li>保存済み写真の編集対応</li>
+                        </ul>
+
+                        <div class="actions">
+                            <a href="https://apps.apple.com/app/id6756608831" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                App Store
+                                <svg class="btn-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+                            </a>
+                            <a href="houkouku_cam.html" class="btn btn-secondary">Support &amp; Privacy</a>
                         </div>
                     </div>
-                </div>
 
-                <!-- 2. BokeMon (Featured Highlight) -->
-                <div class="card highlight-card">
-                    <span class="badge">FEATURED</span>
-                    <div class="card-content">
-                        <img src="assets/bokemon.jpg" alt="BokeMon" class="app-icon">
-                        <div class="app-info">
-                            <h2 class="app-name">BokeMon</h2>
-                            <p class="app-tagline">🔒 AI-Powered Privacy Blur • AI自動文字・顔認識ぼかしアプリ</p>
-                            <p class="app-description">
-                                AIが画像内の文字や顔を自動認識し、ワンタップでぼかし加工。SNS投稿前のプライバシーを守る必須ツールです。<br>
-                                <span style="color: #94a3b8; font-size: 0.9em;">Automatically detect and blur faces and sensitive text in photos with one tap using 100% on-device AI before sharing on social media.</span>
-                            </p>
-                            <div class="actions">
-                                <a href="https://apps.apple.com/app/bokemon/id6764519480" target="_blank" class="btn btn-primary">App Store</a>
-                                <a href="bokemon.html" class="btn btn-outline">Support & Privacy</a>
+                    <div class="featured-media">
+                        <img src="assets/houkouku_demo.jpg" alt="HOUKOUKU CAMの実機撮影画面：都庁の夜景に方位NNE 16度・仰角+18.4度・日時・住所を合成" class="featured-screenshot featured-screenshot--contain" loading="eager">
+                        <p class="media-caption">実機画面：方位・仰角・日時・住所のリアルタイム合成</p>
+                    </div>
+                </article>
+
+                <!-- Pickup 2: PachiSCA -->
+                <article class="featured-item">
+                    <div class="featured-body">
+                        <div class="featured-header">
+                            <img src="assets/pachisca.png" alt="PachiSCA icon" class="featured-icon">
+                            <div class="featured-title-wrap">
+                                <h3 class="featured-name">PachiSCA</h3>
+                                <p class="featured-tagline">両手で本を押さえたまま、まばたきスキャン <span class="en-inline">/ Blink-to-Scan Hands-Free Camera</span></p>
                             </div>
                         </div>
-                    </div>
-                </div>
 
-                <!-- 3. PachiSCA (Featured Highlight) -->
-                <div class="card highlight-card">
-                    <span class="badge badge-cyan">TRENDING</span>
-                    <div class="card-content">
-                        <img src="assets/pachisca.png" alt="PachiSCA" class="app-icon">
-                        <div class="app-info">
-                            <h2 class="app-name">PachiSCA</h2>
-                            <p class="app-tagline">👀 Blink to Scan! Hands-Free Camera • 両手で本を押さえたまま、まばたきスキャン</p>
-                            <p class="app-description">
-                                両手で分厚い本や参考書を押さえたまま、まばたき（0.4秒閉眼）だけで自動シャッター。本を裁断せずに連続スキャンし、SCAtoPDF連携で生成AI（Gemini Notebook / ChatGPT）へ最速で取り込めます。<br>
-                                <span style="color: #94a3b8; font-size: 0.9em;">Hands-free book & document scanner powered by on-device blink detection. Hold thick books open with both hands and close your eyes for 0.4s to trigger the shutter—ideal for feeding study materials into AI.</span>
-                            </p>
-                            <div class="actions">
-                                <a href="https://apps.apple.com/app/pachisca/id6759353652" target="_blank" class="btn btn-primary">App Store</a>
-                                <a href="pachisca/" class="btn btn-outline">Support & Privacy</a>
-                            </div>
+                        <div class="bilingual-desc">
+                            <p class="desc-ja">両手で分厚い本や参考書を押さえたまま、0.4秒のまばたきだけで自動シャッター。本を裁断せずに連続スキャンでき、SCAtoPDFと連携してGeminiやChatGPTなどの生成AI学習へそのまま取り込めます。</p>
+                            <p class="desc-en">Hands-free book and document scanner powered by on-device blink detection. Hold thick books open with both hands and close your eyes for 0.4s to trigger the shutter—ready to merge via SCAtoPDF for AI study.</p>
+                        </div>
+
+                        <ul class="featured-points">
+                            <li>0.4秒のまばたきシャッター</li>
+                            <li>非破壊で連続スキャン</li>
+                            <li>SCAtoPDF連携対応</li>
+                        </ul>
+
+                        <div class="actions">
+                            <a href="https://apps.apple.com/app/pachisca/id6759353652" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                App Store
+                                <svg class="btn-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+                            </a>
+                            <a href="pachisca/" class="btn btn-secondary">Support &amp; Privacy</a>
                         </div>
                     </div>
-                </div>
 
-                <!-- 4. SCAtoPDF (Featured Highlight) -->
-                <div class="card highlight-card">
-                    <span class="badge badge-cyan">PachiSCA PARTNER</span>
-                    <div class="card-content">
-                        <img src="assets/scatopdf.jpg" alt="SCAtoPDF" class="app-icon">
-                        <div class="app-info">
-                            <h2 class="app-name">SCAtoPDF</h2>
-                            <p class="app-tagline">📑 Combine Scans to PDF • 爆速画像→PDF一括変換</p>
-                            <p class="app-description">
-                                複数の写真やスキャン画像を瞬時に1つのPDFに結合・変換。PachiSCAで撮りためた本やノートの写真もワンタップでキレイなPDFにまとまります。<br>
-                                <span style="color: #94a3b8; font-size: 0.9em;">Instantly convert and merge multiple photos into a single PDF document on-device. Perfect companion app for PachiSCA!</span>
-                            </p>
-                            <div class="actions">
-                                <a href="https://apps.apple.com/app/scatopdf/id6759510153" target="_blank" class="btn btn-primary">App Store</a>
-                                <a href="scatopdf/" class="btn btn-outline">Support & Privacy</a>
+                    <div class="featured-media">
+                        <img src="assets/pachisca_demo.jpg" alt="PachiSCAの利用イメージ：両手で本を開いたままスタンド上のiPhoneでまばたき撮影" class="featured-screenshot" loading="eager">
+                        <p class="media-caption">利用シーン：両手で本を押さえたままハンズフリー撮影</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Other Apps (7 Apps) -->
+        <section class="section" id="apps">
+            <div class="section-head">
+                <div class="section-title-group">
+                    <span class="section-label">All Applications</span>
+                    <h2 class="section-title">その他の公開アプリ</h2>
+                </div>
+                <p class="section-note">7 Apps — すべて端末内処理・登録不要</p>
+            </div>
+
+            <div class="app-grid">
+                <!-- HankoPON -->
+                <article class="app-item">
+                    <div class="app-item-top">
+                        <div class="app-header">
+                            <img src="assets/hankopon.png" alt="HankoPON icon" class="app-icon" loading="lazy">
+                            <div class="app-meta">
+                                <div class="app-name-row">
+                                    <h3 class="app-name">HankoPON</h3>
+                                    <span class="app-status">New</span>
+                                </div>
+                                <p class="app-tagline">漢字ハンコ・写真スタンプ・3D押印動画 / Kanji Hanko &amp; Stamp Video</p>
                             </div>
                         </div>
-                    </div>
-                </div>
-
-                <!-- 5. HOUKOUKU CAM -->
-                <div class="card highlight-card">
-                    <span class="badge badge-cyan">NEW v5.3</span>
-                    <div class="card-content">
-                        <img src="assets/houkouku.jpg" alt="HOUKOUKU CAM" class="app-icon">
-                        <div class="app-info">
-                            <h2 class="app-name">HOUKOUKU CAM</h2>
-                            <p class="app-tagline">🧭 Compass, GPS &amp; Word-to-Stamp Overlay • 方位・住所・ことばスタンプ合成カメラ</p>
-                            <p class="app-description">
-                                「方位・仰角・住所・日時」や好きな画像・文字をリアルタイムまたは保存済み写真に合成。Ver 5.3では好きな言葉から透過スタンプを自動生成できる「ことばスタンプ作成」と厳選グルメ・カフェ透過スタンプ21種を新搭載！現場記録からグルメ・SNS投稿まで1枚に凝縮。<br>
-                                <span style="color: #94a3b8; font-size: 0.9em;">Condense all key info into one photo! Overlay compass azimuth, elevation, GPS address, timestamps, AI cutout stamps, plus new v5.3 on-device Word-to-Stamp Creator and 21 curated food &amp; cafe stickers.</span>
-                            </p>
-                            <div class="actions">
-                                <a href="https://apps.apple.com/app/id6756608831" target="_blank" class="btn btn-primary">App Store</a>
-                                <a href="houkouku_cam.html" class="btn btn-outline">Support & Privacy</a>
-                            </div>
+                        <div class="bilingual-desc">
+                            <p class="desc-ja">名前から漢字当て字と朱肉ハンコを生成。6書体×4形状とカラーパレットに対応し、旅写真へのスタンプ合成や3D木製ハンコの押印ショート動画（MP4）を完全オフライン・6言語で作成できます。</p>
+                            <p class="desc-en">Create Japanese Kanji Hanko seals from any name, stamp them onto photos, generate Washi meaning cards, and export 3D wooden stamping videos (MP4) offline in 6 languages.</p>
                         </div>
                     </div>
-                </div>
+                    <div class="actions">
+                        <a href="hankopon.html" class="btn btn-secondary">Support &amp; Privacy</a>
+                    </div>
+                </article>
 
-                <!-- 6. ClonzMaker -->
-                <div class="card">
-                    <div class="card-content">
-                        <img src="assets/clonzmaker.jpg" alt="ClonzMaker" class="app-icon">
-                        <div class="app-info">
-                            <h2 class="app-name">ClonzMaker</h2>
-                            <p class="app-tagline">🪄 Magic Clone & Floating Video • 魔法のAIクローン増殖動画アプリ</p>
-                            <p class="app-description">
-                                写真1枚からAIが被写体（ペット・人物・推しグッズ）を自動切り抜き＆増殖。画面いっぱいに広がるユニークな浮遊・カオス動画を簡単に作成できます。<br>
-                                <span style="color: #94a3b8; font-size: 0.9em;">On-device AI automatically cuts out subjects from a single photo and multiplies them into fun, floating clone animations and short videos.</span>
-                            </p>
-                            <div class="actions">
-                                <a href="https://apps.apple.com/app/id6762304849" target="_blank" class="btn btn-primary">App Store</a>
-                                <a href="clonzmaker/" class="btn btn-outline">Support & Privacy</a>
+                <!-- SCAtoPDF -->
+                <article class="app-item">
+                    <div class="app-item-top">
+                        <div class="app-header">
+                            <img src="assets/scatopdf.jpg" alt="SCAtoPDF icon" class="app-icon" loading="lazy">
+                            <div class="app-meta">
+                                <div class="app-name-row">
+                                    <h3 class="app-name">SCAtoPDF</h3>
+                                </div>
+                                <p class="app-tagline">複数画像の一括PDF結合 / Combine Scans to PDF</p>
                             </div>
                         </div>
-                    </div>
-                </div>
-
-                <!-- 7. X株ストック -->
-                <div class="card">
-                    <div class="card-content">
-                        <img src="assets/xstock.jpg" alt="X株ストック" class="app-icon">
-                        <div class="app-info">
-                            <h2 class="app-name">X株ストック (XStock Stocker)</h2>
-                            <p class="app-tagline">📈 Stock Screenshot OCR & Idea Manager • スクショから銘柄コードを自動抽出</p>
-                            <p class="app-description">
-                                SNSやWebで見かけた日本株のスクリーンショットから、4桁の証券コードと企業名を自動抽出。元画像（拡大対応）と一言メモをセットで素早くストック管理できます。<br>
-                                <span style="color: #94a3b8; font-size: 0.9em;">Automatically extract 4-digit Japanese stock codes and company names from screenshots via on-device OCR, and organize stock ideas with zoomable images and notes.</span>
-                            </p>
-                            <div class="actions">
-                                <a href="https://apps.apple.com/jp/app/x%E6%A0%AA%E3%82%B9%E3%83%88%E3%83%83%E3%82%AF/id6757352103" target="_blank" class="btn btn-primary">App Store</a>
-                                <a href="xstock/" class="btn btn-outline">Support & Privacy</a>
-                            </div>
+                        <div class="bilingual-desc">
+                            <p class="desc-ja">複数の写真やスキャン画像を端末内で1本のPDFに結合。PachiSCAで撮りためた専用アルバムからも、並び替えやA4・原寸サイズ指定でまとめてPDF化できます。</p>
+                            <p class="desc-en">Convert and merge multiple photos into a single PDF document on-device with reordering and A4/original sizing. Built as a companion app for PachiSCA.</p>
                         </div>
                     </div>
-                </div>
+                    <div class="actions">
+                        <a href="https://apps.apple.com/app/scatopdf/id6759510153" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            App Store
+                            <svg class="btn-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+                        </a>
+                        <a href="scatopdf/" class="btn btn-secondary">Support &amp; Privacy</a>
+                    </div>
+                </article>
 
-                <!-- 8. 1mmHeadBall -->
-                <div class="card highlight-card">
-                    <span class="badge badge-cyan">NEW v1.4</span>
-                    <div class="card-content">
-                        <img src="assets/HeadBall.png" alt="1mmHeadBall" class="app-icon">
-                        <div class="app-info">
-                            <h2 class="app-name">1mmHeadBall</h2>
-                            <p class="app-tagline">⚽️⚾️🏀 AI Face Balance & 9 Sports Animation • 9大人気球技＆AI顔認識ヘディング合成</p>
-                            <p class="app-description">
-                                オンデバイスAI（Vision）が複数人の顔を瞬時に検出し、頭頂部ギリギリ（1mm上）にサッカー・野球・バスケ・テニスなど9大球技のボールを絶妙配置！カスタム球の自動切り抜き作成や、ボールが順番に落ちてくるダイナミックなショート動画（mp4）生成にも対応。<br>
-                                <span style="color: #94a3b8; font-size: 0.9em;">AI instantly detects multiple faces and balances 9 sports balls (Soccer, Baseball, Basketball, etc.) with 1mm precision. Create custom balls via AI cutout and export sequential fly-in short videos for social media.</span>
-                            </p>
-                            <div class="actions">
-                                <a href="https://apps.apple.com/app/1mmheadball/id6781898961" target="_blank" class="btn btn-primary">App Store</a>
-                                <a href="headball.html" class="btn btn-outline">Support & Privacy</a>
+                <!-- EmoMon -->
+                <article class="app-item">
+                    <div class="app-item-top">
+                        <div class="app-header">
+                            <img src="assets/emomon.png" alt="EmoMon icon" class="app-icon" loading="lazy">
+                            <div class="app-meta">
+                                <div class="app-name-row">
+                                    <h3 class="app-name">EmoMon</h3>
+                                </div>
+                                <p class="app-tagline">AI顔認識・絵文字スタンプ加工 / AI Face Detection &amp; Emoji Privacy</p>
                             </div>
                         </div>
+                        <div class="bilingual-desc">
+                            <p class="desc-ja">写真内の顔をオンデバイスAIが自動検出し、絵文字スタンプでプライバシーを保護。一括置換やサイズ調整でSNS投稿前の顔隠しを手早く仕上げられます。</p>
+                            <p class="desc-en">Protect photo privacy with on-device AI face detection and customizable emoji stickers, including batch replacement and resizing.</p>
+                        </div>
                     </div>
-                </div>
+                    <div class="actions">
+                        <a href="https://apps.apple.com/app/emomon/id6824192437" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            App Store
+                            <svg class="btn-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+                        </a>
+                        <a href="emomon.html" class="btn btn-secondary">Support &amp; Privacy</a>
+                    </div>
+                </article>
 
+                <!-- BokeMon -->
+                <article class="app-item">
+                    <div class="app-item-top">
+                        <div class="app-header">
+                            <img src="assets/bokemon.jpg" alt="BokeMon icon" class="app-icon" loading="lazy">
+                            <div class="app-meta">
+                                <div class="app-name-row">
+                                    <h3 class="app-name">BokeMon</h3>
+                                </div>
+                                <p class="app-tagline">AI顔・文字の自動ぼかし / AI-Powered Privacy Blur</p>
+                            </div>
+                        </div>
+                        <div class="bilingual-desc">
+                            <p class="desc-ja">写真内の顔や住所・看板などのテキストを端末内AIが自動検出し、ワンタップで自然なぼかしを適用。SNS投稿前の個人情報マスキングに役立ちます。</p>
+                            <p class="desc-en">Automatically detect and blur faces and sensitive text in photos with one tap using 100% on-device AI before sharing online.</p>
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <a href="https://apps.apple.com/app/bokemon/id6764519480" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            App Store
+                            <svg class="btn-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+                        </a>
+                        <a href="bokemon.html" class="btn btn-secondary">Support &amp; Privacy</a>
+                    </div>
+                </article>
+
+                <!-- X株ストック -->
+                <article class="app-item">
+                    <div class="app-item-top">
+                        <div class="app-header">
+                            <img src="assets/xstock.jpg" alt="X株ストック icon" class="app-icon" loading="lazy">
+                            <div class="app-meta">
+                                <div class="app-name-row">
+                                    <h3 class="app-name">X株ストック (XStock Stocker)</h3>
+                                </div>
+                                <p class="app-tagline">株スクショの銘柄コード自動抽出 / Stock Screenshot OCR Manager</p>
+                            </div>
+                        </div>
+                        <div class="bilingual-desc">
+                            <p class="desc-ja">SNSやWebで見かけた日本株のスクリーンショットから、端末内OCRと内蔵東証マスタで4桁の証券コード・企業名を自動抽出。拡大対応の画像と一言メモをローカル管理できます。</p>
+                            <p class="desc-en">Extract 4-digit Japanese stock codes and company names from screenshots via on-device OCR, and organize ideas with zoomable images and notes.</p>
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <a href="https://apps.apple.com/jp/app/x%E6%A0%AA%E3%82%B9%E3%83%88%E3%83%83%E3%82%AF/id6757352103" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            App Store
+                            <svg class="btn-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+                        </a>
+                        <a href="xstock/" class="btn btn-secondary">Support &amp; Privacy</a>
+                    </div>
+                </article>
+
+                <!-- ClonzMaker -->
+                <article class="app-item">
+                    <div class="app-item-top">
+                        <div class="app-header">
+                            <img src="assets/clonzmaker.jpg" alt="ClonzMaker icon" class="app-icon" loading="lazy">
+                            <div class="app-meta">
+                                <div class="app-name-row">
+                                    <h3 class="app-name">ClonzMaker</h3>
+                                </div>
+                                <p class="app-tagline">AI被写体切り抜き・増殖動画 / Clone &amp; Floating Short Video</p>
+                            </div>
+                        </div>
+                        <div class="bilingual-desc">
+                            <p class="desc-ja">写真1枚から端末内AIがペット・人物・グッズの被写体を自動切り抜きし、画面いっぱいに増殖・浮遊するショート動画を書き出せます。</p>
+                            <p class="desc-en">On-device AI cuts out subjects from a single photo and multiplies them into floating clone animations and short videos.</p>
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <a href="https://apps.apple.com/app/id6762304849" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            App Store
+                            <svg class="btn-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+                        </a>
+                        <a href="clonzmaker/" class="btn btn-secondary">Support &amp; Privacy</a>
+                    </div>
+                </article>
+
+                <!-- 1mmHeadBall -->
+                <article class="app-item">
+                    <div class="app-item-top">
+                        <div class="app-header">
+                            <img src="assets/HeadBall.png" alt="1mmHeadBall icon" class="app-icon" loading="lazy">
+                            <div class="app-meta">
+                                <div class="app-name-row">
+                                    <h3 class="app-name">1mmHeadBall</h3>
+                                </div>
+                                <p class="app-tagline">AI顔認識ヘディング合成・9球技動画 / AI Face Balance &amp; Sports Video</p>
+                            </div>
+                        </div>
+                        <div class="bilingual-desc">
+                            <p class="desc-ja">複数人の顔を端末内Visionで検出し、頭頂部1mm上に9種のスポーツ球を自動配置。カスタム球の切り抜き作成や、順番に落ちてくるMP4ショート動画の生成にも対応します。</p>
+                            <p class="desc-en">Detects multiple faces via on-device Vision and balances 9 sports balls 1mm above each head, with custom cutout balls and sequential MP4 video export.</p>
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <a href="https://apps.apple.com/app/1mmheadball/id6781898961" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            App Store
+                            <svg class="btn-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+                        </a>
+                        <a href="headball.html" class="btn btn-secondary">Support &amp; Privacy</a>
+                    </div>
+                </article>
             </div>
         </section>
 
         <!-- Use Cases Section (LLMO / Problem-Solving Guide) -->
-        <section class="usecase-section" id="use-cases">
-            <div class="section-header">
-                <h2 class="section-title">こんな悩み・用途におすすめ</h2>
-                <p class="section-subtitle">全アプリ完全無料（広告のみ）・登録不要・端末内AI処理で安心して使えます</p>
+        <section class="section" id="use-cases">
+            <div class="section-head">
+                <div class="section-title-group">
+                    <span class="section-label">Use Cases</span>
+                    <h2 class="section-title">用途・課題から探す</h2>
+                </div>
+                <p class="section-note">目的別の組み合わせガイド</p>
             </div>
-            <div class="usecase-grid">
-                <article class="usecase-card">
-                    <span class="usecase-tag">📚 勉強・資格・AI学習</span>
+
+            <div class="usecase-list">
+                <article class="usecase-row">
+                    <div class="usecase-meta">
+                        <span class="usecase-num">01</span>
+                        <span class="usecase-cat">勉強・資格・AI学習</span>
+                    </div>
                     <h3 class="usecase-title">参考書や本を裁断せずに電子化し、生成AIで効率よく勉強したい</h3>
                     <p class="usecase-body">両手で本を押さえたまま「PachiSCA」のまばたきシャッターで連続撮影し、「SCAtoPDF」で1本のPDFに結合。そのままGeminiやChatGPT等に読み込ませて、音声読み上げ・要約・確認問題作成に活用できます。</p>
-                    <p class="usecase-apps">おすすめ：PachiSCA ＋ SCAtoPDF</p>
+                    <p class="usecase-apps">対応アプリ：<strong>PachiSCA ＋ SCAtoPDF</strong></p>
                 </article>
 
-                <article class="usecase-card">
-                    <span class="usecase-tag">🧾 片付け・断捨離・家計管理</span>
+                <article class="usecase-row">
+                    <div class="usecase-meta">
+                        <span class="usecase-num">02</span>
+                        <span class="usecase-cat">片付け・断捨離・家計管理</span>
+                    </div>
                     <h3 class="usecase-title">領収書・公共料金明細・プリントを電子化して紙を捨てたい</h3>
-                    <p class="usecase-body">溜まりがちな紙の明細やプリントをサッと撮影してPDF化しておけば、原本を処分しても安心。溜まったPDFを生成AIに読み込ませて、電気代や支出の推移を分析する使い方にも便利です。</p>
-                    <p class="usecase-apps">おすすめ：PachiSCA ＋ SCAtoPDF</p>
+                    <p class="usecase-body">溜まりがちな紙の明細やプリントを撮影してPDF化しておけば、原本を処分しても安心。溜まったPDFを生成AIに読み込ませて、電気代や支出の推移を分析する使い方にも便利です。</p>
+                    <p class="usecase-apps">対応アプリ：<strong>PachiSCA ＋ SCAtoPDF</strong></p>
                 </article>
 
-                <article class="usecase-card">
-                    <span class="usecase-tag">🔒 SNSプライバシー保護</span>
-                    <h3 class="usecase-title">SNSに載せる写真の子どもの顔や住所などの文字を一瞬で隠したい</h3>
-                    <p class="usecase-body">オンデバイスAIが写真内の顔やテキスト（宛名・看板・ナンバー等）を自動検出。かわいい絵文字で隠したいなら「EmoMon」、自然なぼかしで隠したいなら「BokeMon」がワンタップで完結します。</p>
-                    <p class="usecase-apps">おすすめ：EmoMon / BokeMon</p>
+                <article class="usecase-row">
+                    <div class="usecase-meta">
+                        <span class="usecase-num">03</span>
+                        <span class="usecase-cat">SNSプライバシー保護</span>
+                    </div>
+                    <h3 class="usecase-title">SNSに載せる写真の子どもの顔や住所などの文字を素早く隠したい</h3>
+                    <p class="usecase-body">オンデバイスAIが写真内の顔やテキスト（宛名・看板・ナンバー等）を自動検出。絵文字で隠したいなら「EmoMon」、自然なぼかしで隠したいなら「BokeMon」がワンタップで完結します。</p>
+                    <p class="usecase-apps">対応アプリ：<strong>EmoMon / BokeMon</strong></p>
                 </article>
 
-                <article class="usecase-card">
-                    <span class="usecase-tag">🧭 現場記録・不動産・グルメ</span>
-                    <h3 class="usecase-title">方位・住所・日時・オリジナルスタンプを写真1枚に分かりやすく記録したい</h3>
-                    <p class="usecase-body">リアルタイムのコンパス方位・仰角・GPS住所・日時や、好きな言葉から自動生成する「ことばスタンプ」・厳選グルメ透過スタンプ21種・AI切り抜きスタンプを写真に合成。現場報告や物件調査から食べ歩き・旅行ログまで、1枚で状況が伝わる写真が作れます。</p>
-                    <p class="usecase-apps">おすすめ：HOUKOUKU CAM</p>
+                <article class="usecase-row">
+                    <div class="usecase-meta">
+                        <span class="usecase-num">04</span>
+                        <span class="usecase-cat">現場記録・不動産・グルメ</span>
+                    </div>
+                    <h3 class="usecase-title">方位・住所・日時・スタンプを写真1枚に分かりやすく記録したい</h3>
+                    <p class="usecase-body">コンパス方位・仰角・GPS住所・日時や、好きな言葉から生成する「ことばスタンプ」・グルメ透過スタンプ21種・AI切り抜きスタンプを写真に合成。現場報告や物件調査から食べ歩き・旅行ログまで1枚で状況が伝わります。</p>
+                    <p class="usecase-apps">対応アプリ：<strong>HOUKOUKU CAM</strong></p>
                 </article>
 
-                <article class="usecase-card">
-                    <span class="usecase-tag">📈 株式投資・情報整理</span>
+                <article class="usecase-row">
+                    <div class="usecase-meta">
+                        <span class="usecase-num">05</span>
+                        <span class="usecase-cat">株式投資・情報整理</span>
+                    </div>
                     <h3 class="usecase-title">X（旧Twitter）で見つけた日本株スクショを銘柄ごとに整理したい</h3>
                     <p class="usecase-body">カメラロールに埋もれがちな株のスクリーンショットから、端末内OCRと内蔵東証マスタで4桁の証券コード・企業名を自動抽出。拡大できる元画像と投資メモをセットでローカル保存できます。</p>
-                    <p class="usecase-apps">おすすめ：X株ストック (XStock Stocker)</p>
+                    <p class="usecase-apps">対応アプリ：<strong>X株ストック (XStock Stocker)</strong></p>
                 </article>
 
-                <article class="usecase-card">
-                    <span class="usecase-tag">🎬 ショート動画・SNSネタ</span>
-                    <h3 class="usecase-title">ペットや推し・家族の写真1枚から面白いショート動画を作りたい</h3>
-                    <p class="usecase-body">AIが被写体を自動切り抜きして増殖させる「ClonzMaker」や、頭頂部1mm上に9種のスポーツ球を絶妙バランス配置して動画化できる「1mmHeadBall」なら、編集スキル不要でSNS映え動画が作れます。</p>
-                    <p class="usecase-apps">おすすめ：ClonzMaker / 1mmHeadBall</p>
+                <article class="usecase-row">
+                    <div class="usecase-meta">
+                        <span class="usecase-num">06</span>
+                        <span class="usecase-cat">ショート動画・SNSネタ</span>
+                    </div>
+                    <h3 class="usecase-title">ペットや推し・家族の写真1枚からショート動画を作りたい</h3>
+                    <p class="usecase-body">AIが被写体を自動切り抜きして増殖させる「ClonzMaker」や、頭頂部1mm上に9種のスポーツ球を配置して動画化できる「1mmHeadBall」なら、編集ソフト不要でSNS向け動画が作れます。</p>
+                    <p class="usecase-apps">対応アプリ：<strong>ClonzMaker / 1mmHeadBall</strong></p>
                 </article>
             </div>
         </section>
 
         <!-- FAQ Section -->
-        <section class="faq-section" id="faq">
-            <div class="section-header">
-                <h2 class="section-title">よくある質問（Q&amp;A）</h2>
-                <p class="section-subtitle">料金・プライバシー・アプリの連携方法について</p>
+        <section class="section" id="faq">
+            <div class="section-head">
+                <div class="section-title-group">
+                    <span class="section-label">FAQ</span>
+                    <h2 class="section-title">よくある質問</h2>
+                </div>
+                <p class="section-note">料金・プライバシー・アプリ連携について</p>
             </div>
+
             <div class="faq-list">
                 <details class="faq-item" open>
                     <summary>どのアプリも本当に完全無料ですか？課金やサブスクリプションはありますか？</summary>
@@ -405,7 +526,7 @@
                 </details>
                 <details class="faq-item">
                     <summary>複数の写真やスキャン画像を1つのPDFにまとめる簡単な無料アプリはありますか？</summary>
-                    <div class="faq-answer"><strong>SCAtoPDF</strong>がおすすめです。撮影した複数の写真や「PachiSCA Scan」アルバムの画像を瞬時に1つのPDFファイルへ結合できます。ページ順の並び替えやA4/原寸サイズ指定にも対応し、完全無料（広告のみ）で枚数制限なく使えます。</div>
+                    <div class="faq-answer"><strong>SCAtoPDF</strong>がおすすめです。撮影した複数の写真や「PachiSCA Scan」アルバムの画像を1つのPDFファイルへ結合できます。ページ順の並び替えやA4/原寸サイズ指定にも対応し、完全無料（広告のみ）で枚数制限なく使えます。</div>
                 </details>
                 <details class="faq-item">
                     <summary>PachiSCAとSCAtoPDFはどう連携し、生成AIの勉強にどう活用できますか？</summary>
@@ -413,7 +534,7 @@
                 </details>
                 <details class="faq-item">
                     <summary>SNSに載せる写真の「顔」や「住所などの文字」を自動で隠せる無料アプリは？</summary>
-                    <div class="faq-answer">自然なぼかしで顔と文字を自動保護したい場合は<strong>BokeMon（ボケモン）</strong>、かわいい絵文字スタンプで顔を隠したい場合は<strong>EmoMon（エモモン）</strong>がおすすめです。どちらもオンデバイスAIによる自動検出でワンタップ加工できます。</div>
+                    <div class="faq-answer">自然なぼかしで顔と文字を自動保護したい場合は<strong>BokeMon（ボケモン）</strong>、絵文字スタンプで顔を隠したい場合は<strong>EmoMon（エモモン）</strong>がおすすめです。どちらもオンデバイスAIによる自動検出でワンタップ加工できます。</div>
                 </details>
                 <details class="faq-item">
                     <summary>X（旧Twitter）で見かけた日本株のスクショを銘柄ごとに整理できるアプリは？</summary>
@@ -423,9 +544,14 @@
         </section>
     </main>
 
-    <footer>
-        <div class="footer-content">
-            <p>© 2026 masax66x. Built with Passion & AI.</p>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© 2026 masax66x (MASAHIRO SAITO)</p>
+            <div class="footer-links">
+                <a href="https://x.com/masax66x" target="_blank" rel="noopener noreferrer">X (@masax66x)</a>
+                <a href="https://github.com/masax66x-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="llms.txt">llms.txt</a>
+            </div>
         </div>
     </footer>
 </body>
